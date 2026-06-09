@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Intermediate Writing Exercise 2</title>
+
+<style>
+
+body{
+font-family:Arial,sans-serif;
+background:#f4f7fb;
+padding:20px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 3px 10px rgba(0,0,0,.08);
+}
+
+h1{
+text-align:center;
+color:#0a66c2;
+}
+
+.exercise{
+display:none;
+}
+
+.exercise.active{
+display:block;
+}
+
+.topic{
+font-size:26px;
+font-weight:bold;
+color:#0a66c2;
+margin-bottom:15px;
+}
+
+.guide{
+background:#eef5ff;
+padding:15px;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+textarea{
+width:100%;
+height:220px;
+padding:12px;
+border:1px solid #ccc;
+border-radius:8px;
+font-size:16px;
+box-sizing:border-box;
+}
+
+.nav-buttons{
+display:flex;
+justify-content:space-between;
+margin-top:20px;
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:8px;
+background:#0a66c2;
+color:white;
+cursor:pointer;
+}
+
+button:hover{
+background:#084d93;
+}
+
+.finish{
+display:none;
+text-align:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Intermediate Writing Exercise 2</h1>
+
+<div class="card">
+
+<h3>📘 Guided Paragraph Writing</h3>
+
+<p>
+Write a paragraph of about 60–100 words.
+Use the guiding questions to help you develop your ideas.
+</p>
+
+<!-- SOAL 1 -->
+<div class="exercise active" id="q1">
+
+<h3>Exercise 1 of 8</h3>
+
+<div class="topic">My Best Friend</div>
+
+<div class="guide">
+• Who is your best friend?<br>
+• How long have you known him/her?<br>
+• Why do you like him/her?
+</div>
+
+<textarea></textarea>
+
+<div class="nav-buttons">
+<div></div>
+<button onclick="next(1)">Next →</button>
+</div>
+
+</div>
+
+<!-- SOAL 2 -->
+<div class="exercise" id="q2">
+
+<h3>Exercise 2 of 8</h3>
+
+<div class="topic">My Favorite Food</div>
+
+<div class="guide">
+• What is your favorite food?<br>
+• Why do you like it?<br>
+• When do you usually eat it?
+</div>
+
+<textarea></textarea>
+
+<div class="nav-buttons">
+<button onclick="previous(2)">← Previous</button>
+<button onclick="next(2)">Next →</button>
+</div>
+
+</div>
+
+<!-- SOAL 3 -->
+<div class="exercise" id="q3">
+
+<h3>Exercise 3 of 8</h3>
+
+<div class="topic">My School</div>
+
+<div class="guide">
+• Where is your school?<br>
+• What do you like about it?<br>
+• What activities do you do there?
+</div>
+
+<textarea></textarea>
+
+<div class="nav-buttons">
+<button onclick="previous(3)">← Previous</button>
+<button onclick="next(3)">Next →</button>
+</div>
+
+</div>
+
+<!-- SOAL 4 -->
+<div class="exercise" id="q4">
+
+<h3>Exercise 4 of 8</h3>
+
+<div class="topic">My Favorite Teacher</div>
+
+<div class="guide">
+• Who is your favorite teacher?<br>
+• What subject does he/she teach?<br>
+• Why do you like him/her?
+</div>
+
+<textarea></textarea>
+
+<div class="nav-buttons">
+<button onclick="previous(4)">← Previous</button>
+<button onclick="next(4)">Next →</button>
+</div>
+
+</div>
+
+<!-- SOAL 5 -->
+<div class="exercise" id="q5">
+
+<h3>Exercise 5 of 8</h3>
+
+<div class="topic">A Memorable Holiday</div>
+
+<div class="guide">
+• Where did you go?<br>
+• Who went with you?<br>
+• What did you do there?
+</div>
+
+<textarea></textarea>
+
+<div class="nav-buttons">
+<button onclick="previous(5)">← Previous</button>
+<button onclick="next(5)">Next →</button>
+</div>
+
+</div>
+
+<!-- SOAL 6 -->
+<div class="exercise" id="q6">
+
+<h3>Exercise 6 of 8</h3>
+
+<div class="topic">My Hobby</div>
+
+<div class="guide">
+• What is your hobby?<br>
+• How often do you do it?<br>
+• Why do you enjoy it?
+</div>
+
+<textarea></textarea>
+
+<div class="nav-buttons">
+<button onclick="previous(6)">← Previous</button>
+<button onclick="next(6)">Next →</button>
+</div>
+
+</div>
+
+<!-- SOAL 7 -->
+<div class="exercise" id="q7">
+
+<h3>Exercise 7 of 8</h3>
+
+<div class="topic">My Daily Routine</div>
+
+<div class="guide">
+• What time do you wake up?<br>
+• What activities do you do?<br>
+• What do you usually do at night?
+</div>
+
+<textarea></textarea>
+
+<div class="nav-buttons">
+<button onclick="previous(7)">← Previous</button>
+<button onclick="next(7)">Next →</button>
+</div>
+
+</div>
+
+<!-- SOAL 8 -->
+<div class="exercise" id="q8">
+
+<h3>Exercise 8 of 8</h3>
+
+<div class="topic">My Dream Job</div>
+
+<div class="guide">
+• What job do you want in the future?<br>
+• Why do you want it?<br>
+• What should you do to achieve it?
+</div>
+
+<textarea></textarea>
+
+<div class="nav-buttons">
+<button onclick="previous(8)">← Previous</button>
+<button onclick="finishExercise()">Finish</button>
+</div>
+
+</div>
+
+<div class="finish" id="finish">
+
+<h2>🎉 Great Job!</h2>
+
+<p>
+You have completed all 8 Guided Paragraph Writing exercises.
+</p>
+
+<p>
+Keep practicing to improve your writing fluency and organization.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function next(number){
+
+document.getElementById(
+"q"+number
+).classList.remove("active");
+
+document.getElementById(
+"q"+(number+1)
+).classList.add("active");
+
+}
+
+function previous(number){
+
+document.getElementById(
+"q"+number
+).classList.remove("active");
+
+document.getElementById(
+"q"+(number-1)
+).classList.add("active");
+
+}
+
+function finishExercise(){
+
+document.getElementById(
+"q8"
+).classList.remove("active");
+
+document.getElementById(
+"finish"
+).style.display="block";
+
+}
+
+</script>
+
+</body>
+</html>
